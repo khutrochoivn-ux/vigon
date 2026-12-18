@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <title>Ví Gọn</title>
+  <meta name="description" content="Quản lý chi tiêu cá nhân gọn nhẹ — dữ liệu chỉ nằm trên máy bạn.">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Ví Gọn">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="app.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <main id="screens">
+      <section id="screen-home" class="screen" aria-label="Hôm nay"></section>
+      <section id="screen-chat" class="screen" aria-label="Trợ lý AI"></section>
+      <section id="screen-analysis" class="screen" aria-label="Phân tích"></section>
+      <section id="screen-settings" class="screen" aria-label="Cài đặt"></section>
+    </main>
+    <nav id="tabbar" aria-label="Điều hướng"></nav>
+  </div>
+  <div id="toast-root" aria-live="polite"></div>
+  <div id="lock-root" role="dialog" aria-label="Khoá ứng dụng"></div>
+  <div id="privacy-cover" aria-hidden="true"><img src="icon-192.png" alt=""></div>
+  <p id="boot-error" class="err" hidden style="padding:40px 20px"></p>
+  <noscript><p style="padding:40px 20px">Ví Gọn cần bật JavaScript.</p></noscript>
+</body>
+</html>
